@@ -8,7 +8,7 @@
           "key": "vless://c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd@e842det.lv1.hopnode.icu:443?encryption=none&type=tcp&security=reality&sni=e842det.lv1.hopnode.icu&pbk=7EdAyo2noqBOpvAUkbE8mhYDHUzSmO_d0_tI5VpWbDw&sid=0b33dbeefa773325&fp=chrome&spx=/#%F0%9F%87%B1%F0%9F%87%BB%20Latvia%2C%20Riga%20%7C%20%5BBL%5D",
           "host": "e842det.lv1.hopnode.icu",
           "port": 443,
-          "latency_ms": 626.0,
+          "latency_ms": 787.4,
           "first_seen": "2026-12-17T23:19:03Z",
           "isp": "OVH SAS"
         }
@@ -31,7 +31,15 @@
           "key": "vless://cd4d6821-8096-4f63-b853-9e587d72dadc@c53d64t.fi17.mirabelt.icu:443?type=tcp&security=reality&sni=c53d64t.fi17.mirabelt.icu&fp=chrome&pbk=LuOw6zy9Q-yubP35IyR8hYLemzdOJja0GyNJ7BnrchY&sid=af4f3fb56565d3cd&spx=/&encryption=none#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D",
           "host": "c53d64t.fi17.mirabelt.icu",
           "port": 443,
-          "latency_ms": 384.2,
+          "latency_ms": 512.2,
+          "first_seen": "2026-12-18T03:46:27Z",
+          "isp": "OVH SAS"
+        },
+        {
+          "key": "vless://e21179eb-07f0-4ca9-85ad-85abb02f5275@f0d6a8t.fi11.hopnode.icu:443?flow=xtls-rprx-vision&fp=firefox&pbk=pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs&security=reality&sid=e4df9a46ae4246b7&sni=f0d6a8t.fi11.hopnode.icu&type=raw#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D",
+          "host": "f0d6a8t.fi11.hopnode.icu",
+          "port": 443,
+          "latency_ms": 532.0,
           "first_seen": "2026-12-18T03:46:27Z",
           "isp": "OVH SAS"
         },
@@ -39,23 +47,15 @@
           "key": "vless://cd4d6821-8096-4f63-b853-9e587d72dadc@c53d64t.fi17.mirabelt.icu:443?type=tcp&security=reality&sni=c53d64t.fi17.mirabelt.icu&fp=firefox&pbk=LuOw6zy9Q-yubP35IyR8hYLemzdOJja0GyNJ7BnrchY&sid=af4f3fb56565d3cd&spx=%2F&encryption=none#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D",
           "host": "c53d64t.fi17.mirabelt.icu",
           "port": 443,
-          "latency_ms": 389.7,
+          "latency_ms": 533.8,
           "first_seen": "2026-12-17T18:48:37Z",
-          "isp": "OVH SAS"
-        },
-        {
-          "key": "vless://e21179eb-07f0-4ca9-85ad-85abb02f5275@f0d6a8t.fi11.hopnode.icu:443?flow=xtls-rprx-vision&fp=firefox&pbk=pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs&security=reality&sid=e4df9a46ae4246b7&sni=f0d6a8t.fi11.hopnode.icu&type=raw#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D",
-          "host": "f0d6a8t.fi11.hopnode.icu",
-          "port": 443,
-          "latency_ms": 480.5,
-          "first_seen": "2026-12-18T03:46:27Z",
           "isp": "OVH SAS"
         },
         {
           "key": "vless://e21179eb-07f0-4ca9-85ad-85abb02f5275@f0d6a8t.fi11.hopnode.icu:443?flow=xtls-rprx-vision&fp=chrome&pbk=pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs&security=reality&sid=e4df9a46ae4246b7&sni=f0d6a8t.fi11.hopnode.icu&type=raw#%F0%9F%87%AB%F0%9F%87%AE%20Finland%2C%20Helsinki%20%7C%20%5BBL%5D",
           "host": "f0d6a8t.fi11.hopnode.icu",
           "port": 443,
-          "latency_ms": 540.6,
+          "latency_ms": 544.0,
           "first_seen": "2026-12-17T23:19:04Z",
           "isp": "OVH SAS"
         }
@@ -117,26 +117,10 @@
     "home": {
       "top10": [
         {
-          "key": "vless://55bd4521-3f45-4749-9855-6f37d0140984@dc56f0g.pl6.hopnode.icu:443?type=grpc&security=reality&fp=firefox&pbk=TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E&sid=943707aa6d8f9300&sni=dc56f0g.pl6.hopnode.icu&serviceName=f285e2f0f29d&encryption=none#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%28%C5%9Ar%C3%B3dmie%C5%9Bcie%29%20%7C%20%5BBL%5D",
-          "host": "dc56f0g.pl6.hopnode.icu",
-          "port": 443,
-          "latency_ms": 367.6,
-          "first_seen": "2026-12-18T03:46:40Z",
-          "isp": "HIVELOCITY, Inc."
-        },
-        {
-          "key": "vless://55bd4521-3f45-4749-9855-6f37d0140984@dc56f0g.pl6.hopnode.icu:443?type=grpc&security=reality&fp=chrome&pbk=TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E&sid=943707aa6d8f9300&sni=dc56f0g.pl6.hopnode.icu&serviceName=f285e2f0f29d&encryption=none#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%28%C5%9Ar%C3%B3dmie%C5%9Bcie%29%20%7C%20%5BBL%5D",
-          "host": "dc56f0g.pl6.hopnode.icu",
-          "port": 443,
-          "latency_ms": 367.7,
-          "first_seen": "2026-12-19T00:59:57Z",
-          "isp": "HIVELOCITY, Inc."
-        },
-        {
           "key": "vless://55bd4521-3f45-4749-9855-6f37d0140984@19636dx.pl6.hopnode.icu:443?type=xhttp&security=reality&fp=chrome&pbk=ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM&sid=466cbc3ae8aac71c&sni=19636dx.pl6.hopnode.icu&path=%2Fb8781628721c&mode=auto&encryption=none#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%28%C5%9Ar%C3%B3dmie%C5%9Bcie%29%20%7C%20%5BBL%5D",
           "host": "19636dx.pl6.hopnode.icu",
           "port": 443,
-          "latency_ms": 377.0,
+          "latency_ms": 472.6,
           "first_seen": "2026-12-18T03:46:40Z",
           "isp": "HIVELOCITY, Inc."
         },
@@ -144,31 +128,31 @@
           "key": "vless://55bd4521-3f45-4749-9855-6f37d0140984@c739cet.pl6.hopnode.icu:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=KacNsEOTNhsYhKkrscOSYyaMTpauvoIgUUx9KKDS-GI&sid=4fe1be6dc5eb3a59&sni=c739cet.pl6.hopnode.icu&encryption=none#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%28%C5%9Ar%C3%B3dmie%C5%9Bcie%29%20%7C%20%5BBL%5D",
           "host": "c739cet.pl6.hopnode.icu",
           "port": 443,
-          "latency_ms": 394.8,
+          "latency_ms": 484.8,
           "first_seen": "2026-12-18T21:31:53Z",
           "isp": "HIVELOCITY, Inc."
         },
         {
-          "key": "vless://8bb9eb74-b75c-42a5-8679-eec47e8169ec@19636dx.pl15.hollins.pics:443?encryption=none&security=reality&sni=19636dx.pl15.hollins.pics&fp=chrome&pbk=ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM&sid=466cbc3ae8aac71c&spx=%2F&type=xhttp&mode=auto&host=19636dx.pl15.hollins.pics&path=%2Fb8781628721c#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%28%C5%9Ar%C3%B3dmie%C5%9Bcie%29%20%7C%20%5BBL%5D",
-          "host": "19636dx.pl15.hollins.pics",
+          "key": "vless://55bd4521-3f45-4749-9855-6f37d0140984@dc56f0g.pl6.hopnode.icu:443?type=grpc&security=reality&fp=chrome&pbk=TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E&sid=943707aa6d8f9300&sni=dc56f0g.pl6.hopnode.icu&serviceName=f285e2f0f29d&encryption=none#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%28%C5%9Ar%C3%B3dmie%C5%9Bcie%29%20%7C%20%5BBL%5D",
+          "host": "dc56f0g.pl6.hopnode.icu",
           "port": 443,
-          "latency_ms": 551.8,
-          "first_seen": "2026-12-18T03:46:40Z",
-          "isp": "OVH SAS"
+          "latency_ms": 493.1,
+          "first_seen": "2026-12-19T00:59:57Z",
+          "isp": "HIVELOCITY, Inc."
         },
         {
-          "key": "vless://8bb9eb74-b75c-42a5-8679-eec47e8169ec@19636dx.pl15.hollins.pics:443?encryption=none&security=reality&sni=19636dx.pl15.hollins.pics&pbk=ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM&sid=466cbc3ae8aac71c&spx=%2F&type=xhttp&mode=auto&host=19636dx.pl15.hollins.pics&path=%2Fb8781628721c&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%28%C5%9Ar%C3%B3dmie%C5%9Bcie%29%20%7C%20%5BBL%5D",
-          "host": "19636dx.pl15.hollins.pics",
+          "key": "vless://55bd4521-3f45-4749-9855-6f37d0140984@dc56f0g.pl6.hopnode.icu:443?type=grpc&security=reality&fp=firefox&pbk=TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E&sid=943707aa6d8f9300&sni=dc56f0g.pl6.hopnode.icu&serviceName=f285e2f0f29d&encryption=none#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%28%C5%9Ar%C3%B3dmie%C5%9Bcie%29%20%7C%20%5BBL%5D",
+          "host": "dc56f0g.pl6.hopnode.icu",
           "port": 443,
-          "latency_ms": 557.3,
-          "first_seen": "2026-12-18T10:17:08Z",
-          "isp": "OVH SAS"
+          "latency_ms": 500.2,
+          "first_seen": "2026-12-18T03:46:40Z",
+          "isp": "HIVELOCITY, Inc."
         },
         {
           "key": "vless://8bb9eb74-b75c-42a5-8679-eec47e8169ec@19636dx.pl15.hollins.pics:443?encryption=none&security=reality&sni=19636dx.pl15.hollins.pics&pbk=ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM&sid=466cbc3ae8aac71c&spx=%2F&type=xhttp&mode=auto&host=19636dx.pl15.hollins.pics&path=%2Fb8781628721c&fp=edge#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%28%C5%9Ar%C3%B3dmie%C5%9Bcie%29%20%7C%20%5BBL%5D",
           "host": "19636dx.pl15.hollins.pics",
           "port": 443,
-          "latency_ms": 562.3,
+          "latency_ms": 579.8,
           "first_seen": "2026-12-18T03:46:40Z",
           "isp": "OVH SAS"
         },
@@ -176,14 +160,30 @@
           "key": "vless://8bb9eb74-b75c-42a5-8679-eec47e8169ec@19636dx.pl15.hollins.pics:443?encryption=none&security=reality&sni=19636dx.pl15.hollins.pics&pbk=ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM&sid=466cbc3ae8aac71c&spx=%2F&type=xhttp&mode=auto&host=19636dx.pl15.hollins.pics&path=%2Fb8781628721c&fp=ios#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%28%C5%9Ar%C3%B3dmie%C5%9Bcie%29%20%7C%20%5BBL%5D",
           "host": "19636dx.pl15.hollins.pics",
           "port": 443,
-          "latency_ms": 593.2,
+          "latency_ms": 598.6,
+          "first_seen": "2026-12-18T03:46:40Z",
+          "isp": "OVH SAS"
+        },
+        {
+          "key": "vless://8bb9eb74-b75c-42a5-8679-eec47e8169ec@19636dx.pl15.hollins.pics:443?encryption=none&security=reality&sni=19636dx.pl15.hollins.pics&pbk=ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM&sid=466cbc3ae8aac71c&spx=%2F&type=xhttp&mode=auto&host=19636dx.pl15.hollins.pics&path=%2Fb8781628721c&fp=firefox#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%28%C5%9Ar%C3%B3dmie%C5%9Bcie%29%20%7C%20%5BBL%5D",
+          "host": "19636dx.pl15.hollins.pics",
+          "port": 443,
+          "latency_ms": 604.0,
+          "first_seen": "2026-12-18T10:17:08Z",
+          "isp": "OVH SAS"
+        },
+        {
+          "key": "vless://8bb9eb74-b75c-42a5-8679-eec47e8169ec@19636dx.pl15.hollins.pics:443?encryption=none&security=reality&sni=19636dx.pl15.hollins.pics&fp=chrome&pbk=ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM&sid=466cbc3ae8aac71c&spx=%2F&type=xhttp&mode=auto&host=19636dx.pl15.hollins.pics&path=%2Fb8781628721c#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%28%C5%9Ar%C3%B3dmie%C5%9Bcie%29%20%7C%20%5BBL%5D",
+          "host": "19636dx.pl15.hollins.pics",
+          "port": 443,
+          "latency_ms": 610.4,
           "first_seen": "2026-12-18T03:46:40Z",
           "isp": "OVH SAS"
         }
       ],
       "total_working": 8,
       "total": 8,
-      "best": "vless://55bd4521-3f45-4749-9855-6f37d0140984@dc56f0g.pl6.hopnode.icu:443?type=grpc&security=reality&fp=firefox&pbk=TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E&sid=943707aa6d8f9300&sni=dc56f0g.pl6.hopnode.icu&serviceName=f285e2f0f29d&encryption=none#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%28%C5%9Ar%C3%B3dmie%C5%9Bcie%29%20%7C%20%5BBL%5D"
+      "best": "vless://55bd4521-3f45-4749-9855-6f37d0140984@19636dx.pl6.hopnode.icu:443?type=xhttp&security=reality&fp=chrome&pbk=ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM&sid=466cbc3ae8aac71c&sni=19636dx.pl6.hopnode.icu&path=%2Fb8781628721c&mode=auto&encryption=none#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%28%C5%9Ar%C3%B3dmie%C5%9Bcie%29%20%7C%20%5BBL%5D"
     },
     "mobile": {
       "top10": [],
@@ -230,7 +230,7 @@
             "key": "vless://b56a7590-d6fc-461f-8bbf-bbaa02e33747@tajomk.co.uk:2083?security=reality&encryption=none&pbk=5vA8j4TqM3oC_Y0ot3ZM5ZtvGAm2y6xWKtwgFi7fhXU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=tajomk.co.uk&sid=8f1672adae6b9a11#%F0%9F%87%B9%F0%9F%87%B7%20Turkey%2C%20Ba%C5%9Fak%C5%9Fehir%20%7C%20%5BBL%5D",
             "host": "tajomk.co.uk",
             "port": 2083,
-            "latency_ms": 278.8,
+            "latency_ms": 349.5,
             "first_seen": "2026-12-18T21:32:12Z",
             "isp": "YottaSrc Cloud & Hosting Services"
           }
@@ -434,5 +434,5 @@
       "best": null
     }
   },
-  "last_deleted_at": "2026-12-19 01:04 UTC"
+  "last_deleted_at": "2026-12-19 06:49 UTC"
 }
